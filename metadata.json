@@ -1,0 +1,8 @@
+{
+  "name": "Alex Lima Design Sobrancelha",
+  "description": "Clínica de estética especializada em design de sobrancelhas em Boa Viagem, CE.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
